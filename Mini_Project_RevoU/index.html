@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project RevoU</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <body class="bg-purple-400 flex items-center justify-center min-h-screen p-4">
+
+  <div class="bg-[#3b1e4d] w-full max-w-2xl mx-auto p-6 md:p-8 rounded-2xl shadow-2xl">
+    
+    <h1 class="text-center text-4xl font-extrabold text-purple-300 mb-8">
+      Todo List
+    </h1>
+
+    <div class="flex flex-wrap md:flex-nowrap gap-2 mb-6">
+      <input type="text" id="taskInput" placeholder="Add a todo..." class="flex-1 p-3 rounded-lg bg-gray-200 focus:outline-none">
+      <input type="date" id="dateInput" class="p-3 rounded-lg bg-gray-200 text-gray-500 focus:outline-none">
+      <button onclick="addTask()" class="bg-purple-500 text-white px-5 rounded-lg text-2xl font-bold">+</button>
+    </div>
+
+    <div class="flex justify-between mb-8">
+      <button onclick="filterTasks()" class="bg-purple-800 text-purple-300 px-6 py-2 rounded-lg font-semibold uppercase text-sm">Filter</button>
+      <button onclick="deleteAll()" class="bg-purple-300 text-purple-900 px-6 py-2 rounded-lg font-semibold uppercase text-sm">Delete All</button>
+    </div>
+
+    <div class="bg-purple-900/50 rounded-xl overflow-hidden">
+      <div class="grid grid-cols-4 p-4 text-purple-300 font-bold text-xs uppercase text-center border-b border-purple-800">
+        <div>Task</div>
+        <div>Due Date</div>
+        <div>Status</div>
+        <div>Actions</div>
+      </div>
+      
+      <div id="taskList">
+        <div id="emptyMessage" class="bg-purple-300 p-8 text-center text-purple-900 font-medium">
+        No Task Found
+        </div>
+    </div>
+
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</body>
+</html>
